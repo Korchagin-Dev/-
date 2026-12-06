@@ -1,7 +1,6 @@
-<img width="840" height="864" alt="Снимок экрана — 2026-12-06 в 16 55 27" src="https://github.com/user-attachments/assets/9b43b343-7810-4bc0-9175-0adcd6d1028f" />
 Копилка
 
-### Приложение для macOS, которое помогает копить на мечты — шаг за шагом
+### Приложение для macOS, которое помогает детям копить на мечты — шаг за шагом
 
 ![Platform](https://img.shields.io/badge/platform-macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Status](https://img.shields.io/badge/status-в_разработке-orange?style=for-the-badge)
@@ -10,7 +9,7 @@
 
 <br>
 
-<img src="screenshots/overview.png" alt="Скриншот приложения Копилка" width="760">
+<img width="840" height="864" alt="Снимок экрана — 2026-12-06 в 16 55 27" src="https://github.com/user-attachments/assets/9b43b343-7810-4bc0-9175-0adcd6d1028f" />
 
 </div>
 
