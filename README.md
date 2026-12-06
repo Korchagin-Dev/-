@@ -1,3 +1,4 @@
+<img width="840" height="864" alt="Снимок экрана — 2026-12-06 в 16 55 27" src="https://github.com/user-attachments/assets/9b43b343-7810-4bc0-9175-0adcd6d1028f" />
 Копилка
 
 ### Приложение для macOS, которое помогает копить на мечты — шаг за шагом
